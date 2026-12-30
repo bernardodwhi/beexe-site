@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>be.exe: aplicativos da Rebird</title>
+<meta name="description" content="Counta.Billie, Cow.Billie e Legal Tape: os aplicativos assinados be.exe, da Rebird Tecnologia Ltda.">
+<link rel="canonical" href="https://be.exe.app.br/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="be.exe">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="be.exe: aplicativos da Rebird">
+<meta property="og:description" content="Você fala. O aplicativo executa. Counta.Billie, Cow.Billie e Legal Tape: três aplicativos, um só autor.">
+<meta property="og:url" content="https://be.exe.app.br/">
+<meta property="og:image" content="https://be.exe.app.br/previa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O «b» do be.exe em ripas de madeira, com luzes amarelas acesas, ao lado da frase: Você fala. O aplicativo executa.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101217">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="pular" href="#counta">Pular para os aplicativos</a>
+<canvas id="cena" aria-hidden="true"></canvas>
+<header>
+  <a class="marca" href="#topo" aria-label="be.exe, início"><svg viewBox="0 0 588 166" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 0H34V70L47.96 58H62.55L112 100.5V135L94 166H0ZM46.35 77.11 33.65 91.89 57.04 112 33.65 132.11 46.35 146.89 86.96 112ZM155 58H183L223 92.38V122H156V135L164.15 142H220L206.08 166H143L125 135V83.78ZM164 82 156 88.88V102H196L172.73 82ZM306 58H334L374 92.38V122H307V135L315.15 142H371L357.08 166H294L276 135V83.78ZM315 82 307 88.88V102H347L323.73 82ZM381 58H418L432 81.26L446 58H483L450.5 112L483 166H446L432 142.74L418 166H381L413.5 112ZM520 58H548L588 92.38V122H521V135L529.15 142H585L571.08 166H508L490 135V83.78ZM529 82 521 88.88V102H561L537.73 82Z"/><path class="pt" d="M235 137H264V166H235Z"/></svg></a>
+  <nav aria-label="Aplicativos"><a href="#counta">Counta.Billie</a><a href="#cow">Cow.Billie</a><a href="#legal">Legal Tape</a></nav>
+  <button class="chave" id="chave" type="button" role="switch" aria-checked="false" hidden><span>Luz</span><i aria-hidden="true"><b></b></i></button>
+</header>
+<p id="aviso" class="some" role="status"></p>
+<main>
+<section id="topo" class="ato" data-ato="0">
+  <picture class="parada"><source media="(max-aspect-ratio:102/100)" srcset="paradas/a0.webp"><img src="paradas/l0.webp" alt=""></picture>
+  <div class="texto">
+    <h1>Você fala.<br>O aplicativo executa.</h1>
+    <p class="tese"><span>Três aplicativos, um só autor.</span> <span>Todos começam pela voz.</span></p>
+    <p class="acoes"><a class="tecla" href="#counta"><span>Ver os aplicativos</span></a></p>
+  </div>
+</section>
+<section id="counta" class="ato longo" data-ato="1" aria-labelledby="t1">
+  <picture class="parada"><source media="(max-aspect-ratio:102/100)" srcset="paradas/a1.webp"><img src="paradas/l1.webp" alt=""></picture>
+  <div class="texto">
+    <h2 id="t1">Counta.Billie</h2>
+    <p class="tese"><span>Fale o gasto.</span> <span>O Billie faz a conta.</span></p>
+    <p>Controle de gastos por voz, foto ou texto. A rosca mostra quanto ainda cabe no mês.</p>
+    <p class="estado"><i aria-hidden="true"></i>Em teste, a caminho do Google Play</p>
+    <p class="acoes"><a class="tecla" href="mailto:contato@rebird.ia.br?subject=Avisem-me%20quando%20o%20Counta.Billie%20sair"><span>Quero ser avisado</span></a></p>
+  </div>
+</section>
+<section id="cow" class="ato longo dia" data-ato="2" aria-labelledby="t2">
+  <picture class="parada"><source media="(max-aspect-ratio:102/100)" srcset="paradas/a2.webp"><img src="paradas/l2.webp" alt=""></picture>
+  <div class="texto">
+    <h2 id="t2">Cow.Billie</h2>
+    <p class="tese"><span>Conte a compra.</span> <span>A fazenda fecha a conta.</span></p>
+    <p>Receitas, despesas e rebanho, fazenda por fazenda. Lance no aplicativo ou por áudio no WhatsApp.</p>
+    <p class="estado vivo"><i aria-hidden="true"></i>No ar, pelo navegador</p>
+    <p class="acoes"><a class="tecla" href="https://www.cowbillie.com.br/" target="_blank" rel="noopener"><span>Visitar o Cow.Billie</span></a></p>
+  </div>
+</section>
+<section id="legal" class="ato maior" data-ato="3" aria-labelledby="t3">
+  <picture class="parada"><source media="(max-aspect-ratio:102/100)" srcset="paradas/a4.webp"><img src="paradas/l4.webp" alt=""></picture>
+  <div class="texto">
+    <h2 id="t3">Legal Tape</h2>
+    <p class="tese"><span>A audiência fala.</span> <span>O texto aparece.</span></p>
+    <p>Transcrição com falantes e tempos, resumo jurídico e rascunho da peça, para o advogado revisar.</p>
+    <p class="estado vivo"><i aria-hidden="true"></i>No ar, com teste grátis. Planos em breve</p>
+    <p class="acoes"><a class="tecla" href="https://legaltape.com.br/" target="_blank" rel="noopener"><span>Visitar o Legal Tape</span></a></p>
+  </div>
+</section>
+<section id="contato" class="ato fim" data-ato="5" aria-labelledby="t5">
+  <picture class="parada"><source media="(max-aspect-ratio:102/100)" srcset="paradas/a5.webp"><img src="paradas/l5.webp" alt=""></picture>
+  <div class="texto">
+    <h2 id="t5">Fale com quem fez.</h2>
+    <p>O be.exe responde por cada aplicativo desta página.</p>
+    <p class="acoes"><a class="tecla" href="mailto:contato@rebird.ia.br?subject=be.exe"><span>Escrever para o be.exe</span></a></p>
+  </div>
+  <footer>
+    <p>© 2026 Rebird Tecnologia Ltda. CNPJ 69.813.320/0001-67. Sete Lagoas, Minas Gerais. <a href="mailto:contato@rebird.ia.br">contato@rebird.ia.br</a></p>
+    <p><a href="https://rebird.ia.br/">Rebird</a><a href="https://rebird.ia.br/privacidade.html">Privacidade</a><a href="https://rebird.ia.br/termos.html">Termos</a></p>
+  </footer>
+</section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
